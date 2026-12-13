@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Cesar"
+            }
+        ],
+        "Category": "",
+        "Description": "Breeze with transparent panels",
+        "Description[es]": "Brisa con paneles transparentes",
+        "Id": "breeze-transparent",
+        "License": "LGPL",
+        "Name": "Breeze Transparent",
+        "Name[es]": "Brisa transparente",
+        "Version": "1.0",
+        "Website": ""
+    },
+    "X-Plasma-API": "5.0",
+    "fallbackTheme": "default"
+}
